@@ -34,14 +34,3 @@ Një platformë "Enterprise" për menaxhimin e aseteve njerëzore, financave ope
    npm run dev
    ```
 
-## Databaza (Supabase)
-Sigurohuni të ekzekutoni skriptin e gjenerimit të databazës (`database_setup.sql`) dhe skriptin e mbushjes me të dhëna (`seed_data.sql`) në panelin **SQL Editor** në Supabase. Kjo do të krijojë tabelat: `departamentet`, `punonjesit`, `projektet`, `punonjes_projekt`, dhe `pagat`.
-
-## Deploy në Vercel
-Ky projekt është gati për tu publikuar (deploy) në Vercel:
-1. Sigurohuni që kodi është "push"-uar në GitHub.
-2. Lidhni repozitorin tuaj në Vercel.
-3. Në cilësimet e projektit në Vercel, shtoni **Environment Variables**:
-   - `VITE_SUPABASE_URL`
-   - `VITE_SUPABASE_ANON_KEY`
-4. Publikoni!
